@@ -2,11 +2,10 @@ import qrcode # type: ignore
 import numpy as np
 import matplotlib.pyplot as plt
 from PIL import Image
+from config import URL_DATA, QR_VERSION, BORDER_SIZE
 
-URL_DATA = "https://youtu.be/xdiEwdy2fmA?si=BpOoxayFxD3nyiI4"
-QR_VERSION = 5
 ERROR_LEVEL = qrcode.constants.ERROR_CORRECT_H
-BORDER_SIZE = 4  
+
 
 def get_qr_matrix(data, version, error_level):
     qr = qrcode.QRCode(

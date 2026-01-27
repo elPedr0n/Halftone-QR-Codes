@@ -1,12 +1,22 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import image_treatment as it
+import qrcode # type: ignore
 import patterns
 from PIL import Image
+from config import *
 
+# LAMBDA = 0.45  
+# INPUT_IMAGE_PATH = "natal.jpg"
 
-LAMBDA = 0.45  
-INPUT_IMAGE_PATH = "natal.jpg"
+# URL_DATA = "https://youtu.be/xdiEwdy2fmA?si=BpOoxayFxD3nyiI4"
+# QR_VERSION = 5
+# ERROR_LEVEL = qrcode.constants.ERROR_CORRECT_H
+# BORDER_SIZE = 4  
+
+# BLACK = 0
+# WHITE = 1
+# PESO = 0.3
 
 def calculate_visual_difference(pat1, pat2):
     return np.mean(np.abs(pat1 - pat2))

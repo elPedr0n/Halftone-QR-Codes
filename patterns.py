@@ -1,9 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
+from config import BLACK, WHITE, PESO
 
-BLACK = 0
-WHITE = 1
-PESO = 0.3
 
 def generate_all_patterns():
 
