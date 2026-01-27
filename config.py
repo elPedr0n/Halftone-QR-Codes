@@ -3,10 +3,10 @@ import matplotlib.pyplot as plt
 import qrcode #type: ignore
 from PIL import Image
 
-LAMBDA = 0.45  
-INPUT_IMAGE_PATH = "natal.jpg"
+INPUT_IMAGE_PATH = "your_path.jpg"
+URL_DATA = "https://google.com"
 
-URL_DATA = "https://youtu.be/xdiEwdy2fmA?si=BpOoxayFxD3nyiI4"
+LAMBDA = 0.45  
 QR_VERSION = 5
 BORDER_SIZE = 4  
 
